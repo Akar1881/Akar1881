@@ -87,4 +87,18 @@
   <p align="center">
     <em>"I build stuff, break stuff, then fix stuff. That's how you learn."</em>
   </p>
-  
+
+  ---
+
+### Social Media
+
+<p align="center">
+  <a href="https://www.facebook.com/share/1DTnUdr3yb/">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+  </a>
+  <a href="https://t.me/akar1881">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
+  </a>
+</p>
+
+---
